@@ -1,0 +1,9 @@
+langchain>=1.0
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+langgraph
+rank_bm25
+pypdf
+truststore
